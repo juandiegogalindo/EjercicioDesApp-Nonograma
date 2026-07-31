@@ -5,9 +5,9 @@ Juego de lógica clásico (también conocido como Picross o Griddler) desarrolla
 Proyecto desarrollado como trabajo en equipo para la materia de Desarrollo de Aplicaciones.
  
 ## Equipo de desarrollo
-- Juan Diego Galindo
-- Juan Pablo Coronado
-- Sofía Torres
+- Juan Diego Galindo - Quinto Semestre
+- Juan Pablo Coronado - Quinto Semestre
+- Sofía Torres - Quinto Semestre
 
 ## Cómo se juega
 - La grilla es de 10x10 casillas.
